@@ -1,6 +1,6 @@
-Welcome to the CG-Research wiki!
+# Welcome to the CG-Research wiki!
 
-Following is a roadmap of the project.
+# Project Roadmap.
 1. Implement the 4 stages of the CG pipeline in Python
     1. Implement screen and framebuffer. [Milestone](https://github.com/habib-university/CG-Research/milestone/1)
         1. Implement screen and framebuffer. [Issue](https://github.com/habib-university/CG-Research/issues/1)
